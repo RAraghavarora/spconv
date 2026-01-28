@@ -35,14 +35,14 @@ cuda_ver = os.environ.get("CUMM_CUDA_VERSION", "")
 #                                     nvcc_version_str)[0]
 #     cuda_ver = version_str
 
-if cuda_ver:
-    cuda_ver_str = cuda_ver.replace(".", "") # 10.2 to 102
+# if cuda_ver:
+#    cuda_ver_str = cuda_ver.replace(".", "") # 10.2 to 102
 
-    RELEASE_NAME += "-cu{}".format(cuda_ver_str)
-    deps = ["cumm-cu{}>=0.4.5, <0.5.0".format(cuda_ver_str)]
-else:
-    deps = ["cumm>=0.4.5, <0.5.0"]
-
+#    RELEASE_NAME += "-cu{}".format(cuda_ver_str)
+#    deps = ["cumm-cu{}>=0.4.5, <0.5.0".format(cuda_ver_str)]
+# else:
+#     deps = ["cumm>=0.4.5, <0.5.0"]
+deps = []
 
 
 DESCRIPTION = 'spatial sparse convolution'
